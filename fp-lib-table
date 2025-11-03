@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "RBT205")(type "KiCad")(uri "${KIPRJMOD}/RBT205.pretty")(options "")(descr ""))
+)
